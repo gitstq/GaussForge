@@ -1,0 +1,35 @@
+{
+  "name": "gaussforge",
+  "version": "1.0.0",
+  "description": "GaussForge - Lightweight 3D Gaussian Splatting Visual Editor Engine | 轻量级3D高斯泼溅可视化编辑引擎",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.28",
+    "@types/react-dom": "^18.3.7",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  },
+  "keywords": [
+    "3d",
+    "gaussian-splatting",
+    "point-cloud",
+    "webgl",
+    "three.js",
+    "visual-editor",
+    "3d-editor"
+  ],
+  "license": "MIT"
+}
